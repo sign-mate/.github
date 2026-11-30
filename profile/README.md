@@ -70,7 +70,7 @@ Signmate는 웹의 텍스트를 농인의 제1언어인 한국수어로 보여�
 | 🖱️ **드래그해서 수어로 보기** | 웹페이지에서 문장을 드래그하면 페이지 옆에 아바타가 나타나 한국수어로 표현합니다. |
 | 🔄 **손 모양 자세히 보기** | 아바타를 회전하고 확대해서 손 모양과 방향을 확인할 수 있습니다. |
 | 🪟 **플로팅 카드** | 보던 페이지를 벗어나지 않고 그 자리에서 수어를 확인합니다. |
-| 🔐 **간편 로그인** | 이메일, 카카오, 구글 계정으로 로그인합니다. |
+| 🔐 **간편 로그인** | 이메일, 카카오, 구글, Apple 계정으로 로그인합니다. |
 | 💳 **무료 / Pro** | 무료 플랜은 하루 30회, Pro 구독은 제한 없이 이용할 수 있습니다. |
 
 <br/>
@@ -99,9 +99,9 @@ flowchart LR
 | 영역 | 기술 |
 |---|---|
 | **AI / 번역** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Hugging Face](https://img.shields.io/badge/KoBART-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Kiwi](https://img.shields.io/badge/Kiwi_형태소_분석기-6DB33F?style=flat-square) |
-| **백엔드** | ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) |
+| **백엔드** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 | **프론트엔드** | ![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white) |
-| **앱** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) |
+| **앱** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) |
 | **데이터** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 
 <br/>
